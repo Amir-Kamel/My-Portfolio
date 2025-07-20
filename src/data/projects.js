@@ -28,7 +28,7 @@ const projectData = [
       "Role-based access for managers and employees.",
       "Built using Django, PostgreSQL, and Bootstrap."
     ],
-    live: movie,
+    live: "https://warehouse-supermaket-django-postgresql.onrender.com/",
     github: "https://github.com/Amir-Kamel/Warehouse_Supermaket_Django_PostgreSQL"
   },
   {
