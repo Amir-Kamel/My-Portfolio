@@ -2,10 +2,10 @@ import {
   FaBuilding,
   FaHandshake,
   FaHardHat,
-  FaMagic,
   FaPlaneDeparture,
   FaProjectDiagram,
 } from 'react-icons/fa';
+import nova from '../assets/nova.png';
 import hotel from '../assets/hotel.png';
 import staticGenerators from '../assets/staticGenerators.png';
 
@@ -14,7 +14,7 @@ const projectData = [
   {
     title: "NOVA Creative Suite",
     tag: "Flask, React, AI models",
-    icon: FaMagic,
+    image: nova,
     description: [
       "Live AI platform with 170+ image, video, audio and 3D models, built in a team of 10 at Singularity.",
       "Built the Workflow Orchestrator, a visual canvas that connects AI steps as nodes.",
