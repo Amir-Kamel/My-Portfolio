@@ -33,7 +33,7 @@ const Hero = () => {
         />
 
         <p className="lead mb-4">
-          A Passionate Software Engineer.
+          Software Engineer: Odoo ERP, Full-Stack Web and AI Products
         </p>
 
         {/* Call to action button scrolls to projects section */}

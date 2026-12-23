@@ -56,6 +56,11 @@ const Header = ({ toggleDarkMode, darkMode }) => {
               </Link>
             </li>
             <li className="nav-item">
+              <Link to="skills" spy={true} smooth={true} duration={500} className="nav-link" style={{ cursor: 'pointer' }}>
+                Skills
+              </Link>
+            </li>
+            <li className="nav-item">
               <Link to="projects" spy={true} smooth={true} duration={500} className="nav-link" style={{ cursor: 'pointer' }}>
                 Projects
               </Link>

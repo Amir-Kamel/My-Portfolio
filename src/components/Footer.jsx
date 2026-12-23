@@ -18,6 +18,7 @@ const Footer = () => {
             <h6 className="fw-bold">Quick Links</h6>
             <ul className="list-unstyled">
               <li><a href="#about" className="text-decoration-none text-light">About</a></li>
+              <li><a href="#skills" className="text-decoration-none text-light">Skills</a></li>
               <li><a href="#projects" className="text-decoration-none text-light">Projects</a></li>
               <li><a href="#contact" className="text-decoration-none text-light">Contact</a></li>
             </ul>

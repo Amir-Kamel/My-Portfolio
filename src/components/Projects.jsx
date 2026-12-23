@@ -18,11 +18,11 @@ const Projects = ({ darkMode }) => {
         >
           <h2 className="fw-bold">My Projects</h2>
           <p className="text-muted">
-            Here are some of the applications and systems I've developed.
+            Products and systems I've worked on. The Odoo projects are internal business systems, so they have no public link.
           </p>
         </motion.div>
 
-        <div className="row">
+        <div className="row justify-content-center">
           {projectData.map((project, index) => (
             <motion.div
               key={index}
@@ -36,14 +36,21 @@ const Projects = ({ darkMode }) => {
               style={{ cursor: 'pointer' }}
             >
               <div className={`card h-100 shadow-sm ${darkMode ? 'card-dark' : 'card-light'}`}>
-                <img
-                  src={project.image}
-                  className="card-img-top"
-                  alt={project.title}
-                  style={{ height: '200px', objectFit: 'cover' }}
-                />
+                {project.image ? (
+                  <img
+                    src={project.image}
+                    className="card-img-top"
+                    alt={project.title}
+                    style={{ height: '200px', objectFit: 'cover' }}
+                  />
+                ) : (
+                  <div className="card-img-top project-banner" aria-hidden="true">
+                    <project.icon />
+                  </div>
+                )}
                 <div className="card-body d-flex flex-column">
                   <h5 className="card-title fw-bold">{project.title}</h5>
+                  <p className="small mb-2" style={{ opacity: 0.75 }}>{project.tag}</p>
                   <ul className="card-text flex-grow-1">
                     {project.description.map((line, i) => (
                       <li key={i}>{line}</li>
@@ -65,7 +72,7 @@ const Projects = ({ darkMode }) => {
                         onMouseEnter={e => (e.currentTarget.style.backgroundColor = '#e6b800')}
                         onMouseLeave={e => (e.currentTarget.style.backgroundColor = '#ffc107')}
                       >
-                        Live Demo <FaExternalLinkAlt className="ms-1" />
+                        {project.liveLabel || 'Live Demo'} <FaExternalLinkAlt className="ms-1" />
                       </a>
                     )}
                     {project.github && (

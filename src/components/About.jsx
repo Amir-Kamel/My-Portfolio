@@ -49,13 +49,13 @@ const About = () => {
           >
             <h2 className="fw-bold mb-3">About Me</h2>
             <p style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
-              I'm <strong>Amir Kamel Kamal Ghabrial</strong>, a graduate of the Faculty of Engineering, Tanta University (Class of 2023). During my studies, I was honored to receive an Erasmus+ scholarship, which allowed me to spend 5 enriching months studying abroad at the University of Bradford in the UK as part of a semester abroad exchange program. This experience broadened my horizons both academically and culturally.
+              I'm <strong>Amir Kamel Kamal Ghabrial</strong>, a Software Engineer who builds business systems, modern web applications and AI-powered products. I enjoy understanding how a business works and turning its rules and cycles into clear, reliable software.
             </p>
             <p style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
-              Following that, I completed a 4-month intensive Python Web Development track at the Information Technology Institute (ITI), where I gained practical skills and hands-on experience building modern, full-stack web applications using technologies like Django and React.
+              At <strong>Global Brands Group</strong> I develop custom Odoo modules, from customer success and travel requests to CRM, projects and accounting. At <strong>Singularity</strong> I work as a full-stack developer on NOVA Creative Suite, a live AI platform for images, video, audio and 3D.
             </p>
             <p style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
-              Currently, I am further developing my expertise as an Odoo developer through hands-on training at Global Brands Group. I am passionate about creating responsive, user-friendly websites and scalable backend systems.
+              I hold a degree in Mechatronics Engineering from Tanta University (2023), spent a semester at the University of Bradford in the UK on an Erasmus+ scholarship, and completed the Full-Stack Web Development program at the Information Technology Institute (ITI).
             </p>
           </motion.div>
         </motion.div>

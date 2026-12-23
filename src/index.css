@@ -46,3 +46,24 @@ html, body {
 }
 
 
+.skill-chip {
+  background-color: #fff3cd;
+  color: #212529;
+  border-radius: 1rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.dark-mode .skill-chip {
+  background-color: #333;
+}
+
+.project-banner {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #212529, #495057);
+  color: #ffc107;
+  font-size: 4rem;
+}
